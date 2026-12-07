@@ -4,7 +4,7 @@
 
 ### Aufbau typischer Krankenhaus- und Praxisnetzwerke
 
-::: {.exam-question .done}
+::: {.exam-question}
 Was sind die typischen Bestandteile eines Krankenhausnetzwerks?
 :::
 
@@ -33,7 +33,7 @@ Merksatz: Server stellen bereit, Clients greifen zu, Switches verbinden Geräte,
 
 ### Client-Server-Konzept
 
-::: {.exam-question .done}
+::: {.exam-question}
 Was ist das Client-Server-Konzept?
 :::
 
@@ -63,7 +63,7 @@ Fielding RT, Nottingham M, Reschke J (2022).
 
 ### Rechnertypen
 
-::: {.exam-question .done}
+::: {.exam-question}
 Was unterscheidet Fat-, Thin- und Zero-Clients?
 :::
 
@@ -90,7 +90,7 @@ Auch Thin und Zero Clients verarbeiten Daten lokal, etwa zur Bilddarstellung und
 
 ### Servertypen
 
-::: {.exam-question .done}
+::: {.exam-question}
 Was sind typische Servertypen (Cluster, dediziert, virtuell, shared)?
 :::
 
@@ -122,7 +122,7 @@ Merksatz: Dediziert = ein Server, eine Aufgabe; shared = mehrere Aufgaben teilen
 
 ### Betriebssysteme
 
-::: {.exam-question .done}
+::: {.exam-question}
 Welche Betriebssysteme sind im Klinikkontext auf Clients, Servern, mobilen Endgeräten und Medizingeräten relevant?
 :::
 
@@ -158,7 +158,7 @@ Bei Medizinprodukten müssen die Herstellerangaben zur unterstützten Betriebsum
 
 ### Schnittstellen
 
-::: {.exam-question .done}
+::: {.exam-question}
 Was ist der Unterschied zwischen Hardware- und Software-Schnittstellen sowie internen und externen Schnittstellen?
 :::
 
@@ -182,7 +182,7 @@ Merksatz: Hardware verbindet Geräte physisch, Software Programme logisch – ob
 
 ### Aufbau und Funktionsweise der Telematik-Infrastruktur
 
-::: {.exam-question .done}
+::: {.exam-question}
 Welche Kernkomponenten braucht die Telematikinfrastruktur (TI)?
 :::
 
@@ -242,7 +242,7 @@ Quellen geprüft am 3. November 2026.
 
 ### Programmbestandteile und Kontrollstrukturen
 
-::: {.exam-question .done}
+::: {.exam-question}
 Welche typischen Bestandteile enthält der Quellcode eines Programms?
 :::
 
@@ -302,7 +302,7 @@ Nicht jedes Programm enthält alle genannten Bestandteile. Kommentare gehören z
 
 ### Ein- und Ausgabe, Bedingungen und Schleifen
 
-::: {.exam-question .done}
+::: {.exam-question}
 Wie werden Ein- und Ausgabe, Bedingungen und Schleifen in Python umgesetzt?
 :::
 
@@ -368,7 +368,7 @@ Python besitzt keine native `do–while`-Schleife. `while True` führt den Schle
 
 ### Algorithmen
 
-::: {.exam-question .done}
+::: {.exam-question}
 Was ist ein Algorithmus, welche Eigenschaften kennzeichnen ihn, und wie unterscheidet er sich von Programm und Modell?
 :::
 
@@ -407,7 +407,7 @@ Die Begriffe Determiniertheit und Determinismus werden nicht einheitlich verwend
 ::::
 
 
-::: {.exam-question .done}
+::: {.exam-question}
 Was beschreibt die O-Notation, und welche grundlegenden algorithmischen Verfahren sollte man kennen?
 :::
 
@@ -466,7 +466,7 @@ National Institute of Standards and Technology (NIST): *Dictionary of Algorithms
 ### Relationale Datenbanken
 
 
-::: {.exam-question .done}
+::: {.exam-question}
 Wie sind Daten in einer relationalen Datenbank organisiert und miteinander verknüpft?
 :::
 
@@ -559,7 +559,7 @@ Ein Fremdschlüssel kann auf einen Primärschlüssel oder einen anderen eindeuti
 
 
 
-::: {.exam-question .done}
+::: {.exam-question}
 Was ist SQL und wie werden damit Tabellen definiert sowie Daten abgefragt und verändert?
 :::
 
@@ -696,7 +696,7 @@ SQL wird häufig in Teilsprachen eingeteilt:
 
 
 
-::: {.exam-question .done}
+::: {.exam-question}
 Warum werden relationale Datenbanken normalisiert?
 :::
 
@@ -744,7 +744,7 @@ Die Normalformen bauen aufeinander auf: Die 3. Normalform setzt die 1. und 2. vo
 
 ### Datenaustauschformate
 
-::: {.exam-question .done}
+::: {.exam-question}
 Welche Datenaustauschformate und -standards sind in der Medizin relevant?
 :::
 
@@ -863,7 +863,7 @@ Quellen geprüft am 05.11.2026.
 ::::
 
 
-::: {.exam-question .done}
+::: {.exam-question}
 Was unterscheidet SOAP und REST, und warum ist das für die Medizininformatik relevant?
 :::
 
@@ -969,7 +969,7 @@ Quellen geprüft am 05.11.2026.
 
 ### Methoden des Software Engineerings
 
-::: {.exam-question .done}
+::: {.exam-question}
 Welche Aufgaben haben Anforderungsanalyse, ER-Modell, UML und BPMN im Software Engineering, und wie hängen sie zusammen?
 :::
 
@@ -1028,7 +1028,7 @@ Quellen geprüft am 06.11.2026.
 
 
 
-::: {.exam-question .done}
+::: {.exam-question}
 Wie unterscheiden sich ER-Modell, UML und BPMN hinsichtlich Zweck, Abstraktion und Zielgruppe?
 :::
 
@@ -1159,7 +1159,7 @@ Quellen geprüft am 06.11.2026.
 
 ### IT-Servicemanagement
 
-::: {.exam-question .done}
+::: {.exam-question}
 Was ist IT-Servicemanagement, und welche Maßnahmen sichern den zuverlässigen Betrieb klinischer IT-Dienste?
 :::
 
@@ -1228,7 +1228,7 @@ Quellen geprüft am 06.11.2026.
 ::::
 
 
-::: {.exam-question .done}
+::: {.exam-question}
 Wie unterscheiden sich Incident, Problem, Service Request und Change im IT-Servicemanagement?
 :::
 

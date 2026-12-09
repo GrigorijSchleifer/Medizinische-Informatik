@@ -1,4 +1,4 @@
-# Informationsysteme {#modul-vii}
+# Informationssysteme {#modul-vii}
 
 ## Rechtliche Aspekte, Definition und Struktur von Krankenhausinformationssystemen und von Arztpraxisinformationssystemen
 
@@ -580,8 +580,6 @@ Quellen geprüft am 16.11.2026.
 
 ## Evaluation von Informations- und Kommunikationssystemen
 
-## Evaluation von Informations- und Kommunikationssystemen
-
 ::: {.exam-question}
 Welche Dimensionen werden bei der Evaluation eines KIS betrachtet, und was bedeutet Usability?
 :::
@@ -772,7 +770,7 @@ Quellen geprüft am 16.11.2026.
 
 
 
-## Datenschutzrechtlicher Belange
+## Berücksichtigung datenschutzrechtlicher Belange
 
 ### Rollen- und Berechtigungskonzepte
 

@@ -232,7 +232,7 @@ Quellen geprüft am 07.11.2026.
 
 
 ::: {.exam-question}
-Wie werden Spezifität, Likelihood Ratios und prädiktive Werte diagnostischer Tests interpretiert, und wie hängen sie von Prävalenz und Vortestwahrscheinlichkeit ab?
+Wie werden Sensitivität, Spezifität, Likelihood Ratios und prädiktive Werte diagnostischer Tests interpretiert, und wie hängen sie von Prävalenz und Vortestwahrscheinlichkeit ab?
 :::
 
 :::: {.exam-answer}
@@ -844,8 +844,10 @@ Quellen geprüft am 08.11.2026.
 
 ## Statistische Methoden
 
+<!-- Notiz, stand vorher sichtbar in der Frage: (correct figure) -->
+
 ::: {.exam-question}
-Nach welchen Kriterien wird ein statistisches Verfahren ausgewählt (correct figure)?
+Nach welchen Kriterien wird ein statistisches Verfahren ausgewählt?
 :::
 
 :::: {.exam-answer}

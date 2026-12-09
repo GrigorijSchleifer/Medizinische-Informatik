@@ -1,6 +1,6 @@
 # Datenmanagement {#modul-ix}
 
-## 9.1 Anwendungssysteme in der Forschung
+## Anwendungssysteme in der Forschung
 
 ::: {.exam-question}
 Welche Anwendungssysteme unterstützen die klinische Forschung, und welche Anforderungen gelten für ihren Einsatz?
@@ -45,7 +45,7 @@ Bei ausgelagerten Systemleistungen bleibt der Sponsor für die ihm obliegenden A
 
 
 
-## 9.2 IT-Strukturen für medizinische Forschungsprojekte
+## IT-Strukturen für medizinische Forschungsprojekte
 
 ::: {.exam-question}
 Wie wird die IT-Struktur einer multizentrischen klinischen Studie geplant, eingerichtet und betrieben?
@@ -82,7 +82,7 @@ Bei klinischen Arzneimittelprüfungen nach der Verordnung (EU) Nr. 536/2014 arch
 
 
 
-## 9.3 Vernetzte medizinische Forschung, Data Sharing und FAIR Data
+## Vernetzte medizinische Forschung, Data Sharing und FAIR Data
 
 ::: {.exam-question}
 Wie werden Gesundheitsdaten für die vernetzte Forschung gemeinsam genutzt, und was bedeuten die FAIR-Prinzipien?
@@ -116,40 +116,7 @@ Merksatz: FAIR-Daten sind auffindbar, über einen geregelten Weg zugänglich, in
 
 
 
-## 9.5 Datenmanagement und Datenintegration
-
-::: {.exam-question}
-Was umfasst Datenmanagement, und wie werden Daten aus verschiedenen Quellen strukturiert, harmonisiert und derselben Person zugeordnet?
-:::
-
-:::: {.exam-answer}
-
-- **Datenmanagement** umfasst Planung, Erfassung, Speicherung, Qualitätsprüfung, Bereitstellung und Aufbewahrung von Daten sowie ihre Löschung nach den geltenden Vorgaben.
-  - **Data Governance** legt Zuständigkeiten, Zugriffsregeln und Qualitätsanforderungen fest.
-  - **Metadaten** beschreiben Bedeutung, Einheit, Herkunft und Erhebungszeitpunkt eines Feldes. Wichtige Qualitätsmerkmale sind Vollständigkeit, Korrektheit, Konsistenz, Plausibilität und Aktualität.
-
-- **Datenintegration** macht Daten aus verschiedenen Quellen gemeinsam auswertbar.
-  - **Syntaktische Harmonisierung** vereinheitlicht Formate und Feldstrukturen. **Semantische Harmonisierung** gleicht die Bedeutung von Feldern, Codes und Einheiten ab.
-    - z. B. werden lokale Kaliumbefunde erst dann demselben Standardcode zugeordnet, wenn Messgröße und Probenmaterial übereinstimmen.
-  - Im **Data Warehouse** werden Daten zentral zusammengeführt. Ein typischer Ablauf ist Extrahieren, Transformieren und Laden (*Extract, Transform, Load*, ETL). Bei einer **föderierten Abfrage** bleiben die Einzeldaten an den Standorten und die Abfrageergebnisse werden zusammengeführt.
-  - **Relationale Tabellen** verknüpfen Datensätze über Schlüssel. Ein **Sternschema** ordnet Messungen in einer Faktentabelle und verknüpft sie mit Dimensionen wie Zeit und Standort.
-
-- **Record Linkage** ordnet Datensätze aus unterschiedlichen Quellen derselben Person zu.
-  - **Deterministisch:** Feste Regeln entscheiden über die Zuordnung, etwa anhand einer gemeinsamen, verlässlichen Patientenkennung.
-  - **Probabilistisch:** Übereinstimmungen und Abweichungen mehrerer Merkmale werden gewichtet. Unsichere Paare können zur manuellen Prüfung vorgesehen werden.
-  - Ein **Master Patient Index (MPI)** verwaltet Patientenidentitäten und ihre zugehörigen Kennungen. Record Linkage kann ihn beim Erkennen von Dubletten unterstützen.
-
-Merksatz: Für eine gemeinsame Auswertung müssen Daten technisch lesbar, inhaltlich vergleichbar und der richtigen Person zugeordnet sein.
-
-::::
-
-
-
-
-
-
-
-## 9.4 Routine- und Registerdaten in der Versorgungsforschung
+## Routine- und Registerdaten in der Versorgungsforschung
 
 ::: {.exam-question}
 Welche Routine- und Registerdaten nutzt die Versorgungsforschung, und welche Stärken und Grenzen haben diese Daten?
@@ -200,7 +167,40 @@ Merksatz: Routinedaten werden nachgenutzt, Registerdaten zweckgebunden erhoben. 
 
 
 
-## 9.6 Klinisches Datenmanagement
+## Datenmanagement und Datenintegration
+
+::: {.exam-question}
+Was umfasst Datenmanagement, und wie werden Daten aus verschiedenen Quellen strukturiert, harmonisiert und derselben Person zugeordnet?
+:::
+
+:::: {.exam-answer}
+
+- **Datenmanagement** umfasst Planung, Erfassung, Speicherung, Qualitätsprüfung, Bereitstellung und Aufbewahrung von Daten sowie ihre Löschung nach den geltenden Vorgaben.
+  - **Data Governance** legt Zuständigkeiten, Zugriffsregeln und Qualitätsanforderungen fest.
+  - **Metadaten** beschreiben Bedeutung, Einheit, Herkunft und Erhebungszeitpunkt eines Feldes. Wichtige Qualitätsmerkmale sind Vollständigkeit, Korrektheit, Konsistenz, Plausibilität und Aktualität.
+
+- **Datenintegration** macht Daten aus verschiedenen Quellen gemeinsam auswertbar.
+  - **Syntaktische Harmonisierung** vereinheitlicht Formate und Feldstrukturen. **Semantische Harmonisierung** gleicht die Bedeutung von Feldern, Codes und Einheiten ab.
+    - z. B. werden lokale Kaliumbefunde erst dann demselben Standardcode zugeordnet, wenn Messgröße und Probenmaterial übereinstimmen.
+  - Im **Data Warehouse** werden Daten zentral zusammengeführt. Ein typischer Ablauf ist Extrahieren, Transformieren und Laden (*Extract, Transform, Load*, ETL). Bei einer **föderierten Abfrage** bleiben die Einzeldaten an den Standorten und die Abfrageergebnisse werden zusammengeführt.
+  - **Relationale Tabellen** verknüpfen Datensätze über Schlüssel. Ein **Sternschema** ordnet Messungen in einer Faktentabelle und verknüpft sie mit Dimensionen wie Zeit und Standort.
+
+- **Record Linkage** ordnet Datensätze aus unterschiedlichen Quellen derselben Person zu.
+  - **Deterministisch:** Feste Regeln entscheiden über die Zuordnung, etwa anhand einer gemeinsamen, verlässlichen Patientenkennung.
+  - **Probabilistisch:** Übereinstimmungen und Abweichungen mehrerer Merkmale werden gewichtet. Unsichere Paare können zur manuellen Prüfung vorgesehen werden.
+  - Ein **Master Patient Index (MPI)** verwaltet Patientenidentitäten und ihre zugehörigen Kennungen. Record Linkage kann ihn beim Erkennen von Dubletten unterstützen.
+
+Merksatz: Für eine gemeinsame Auswertung müssen Daten technisch lesbar, inhaltlich vergleichbar und der richtigen Person zugeordnet sein.
+
+::::
+
+
+
+
+
+
+
+## Klinisches Datenmanagement
 
 ::: {.exam-question}
 Wie läuft das klinische Datenmanagement von der Studienplanung bis zur Auswertung ab?
@@ -241,7 +241,7 @@ Merksatz: Der Prüfplan bestimmt, was erhoben wird. Der Datenmanagementplan rege
 
 
 
-## 9.7 Digitale Wissensvermittlung
+## Digitale Wissensvermittlung
 
 ::: {.exam-question}
 Wie unterscheiden sich E-Learning, Blended Learning und digitale Patienteninformation, und worauf kommt es bei ihrem Einsatz an?

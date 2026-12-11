@@ -6,7 +6,7 @@ Automatisch erzeugt aus `abkuerzungen.tsv` (`python3 scripts/abkuerzungen.py`) �
 |---|---|---|---|
 | **AAL** | Ambient Assisted Living | altersgerechte Assistenzsysteme in der Wohnung, z. B. Sturzsensor | X |
 | **ABDA** | Bundesvereinigung Deutscher Apothekerverbände | Dachverband der Apotheker; ABDATA liefert die Arzneimitteldatenbank fürs KIS | VI |
-| **ADT** | Admission, Discharge, Transfer | HL7-v2-Nachrichtentyp für Aufnahme, Entlassung, Verlegung | VII, IX |
+| **ADT** | Admission, Discharge, Transfer | HL7-v2-Nachrichtentyp für Aufnahme, Entlassung, Verlegung | I, VII |
 | **AES** | Advanced Encryption Standard | symmetrische Verschlüsselung, z. B. Server-Festplatten | II |
 | **ALARP** | As Low As Reasonably Practicable | Restrisiko so niedrig wie vernünftig machbar (Risikomanagement ISO 14971) | VIII |
 | **ALCOA** | Attributable, Legible, Contemporaneous, Original, Accurate | Qualitätsanforderungen an Studiendaten (GCP) | IX |
@@ -32,7 +32,7 @@ Automatisch erzeugt aus `abkuerzungen.tsv` (`python3 scripts/abkuerzungen.py`) �
 | **BSI** | Bundesamt für Sicherheit in der Informationstechnik | IT-Grundschutz, KRITIS-Aufsicht | II, IV, VII, X |
 | **BSI-KritisV** | BSI-Kritisverordnung | legt fest, ab wann ein Krankenhaus KRITIS ist (30.000 vollstationäre Fälle/Jahr) | II, VII |
 | **BÄK** | Bundesärztekammer | Herausgeberin des (Muster-)Kursbuchs | IV, VIII, IX |
-| **CDA** | Clinical Document Architecture | HL7-XML-Standard für klinische Dokumente, z. B. Arztbrief | I, IV, VII |
+| **CDA** | Clinical Document Architecture | HL7-XML-Standard für klinische Dokumente, z. B. Arztbrief | I |
 | **CDASH** | Clinical Data Acquisition Standards Harmonization | CDISC-Standard für die Datenerfassung (eCRF-Felder) | IX |
 | **CDISC** | Clinical Data Interchange Standards Consortium | Datenstandards für klinische Studien (CDASH, SDTM, ODM) | IX |
 | **CDS** | Clinical Decision Support | Entscheidungsunterstützung (vgl. CDSS) | VI |
@@ -52,6 +52,7 @@ Automatisch erzeugt aus `abkuerzungen.tsv` (`python3 scripts/abkuerzungen.py`) �
 | **DIN** | Deutsches Institut für Normung | deutsche Normen, z. B. DIN EN ISO 14971 | VII, VIII |
 | **DiPA** | Digitale Pflegeanwendung | Pflege-Pendant zur DiGA (SGB XI) | X |
 | **DIZ** | Datenintegrationszentrum | MII-Einheit an Unikliniken, bereitet Routinedaten für Forschung auf | III, VII, IX |
+| [ **DIVI** ]{.neu} | [Deutsche Interdisziplinäre Vereinigung für Intensiv- und Notfallmedizin]{.neu} | [Fachgesellschaft; Sektion Notfalldokumentation: DIVI-Notfalleinsatzprotokoll und MIND]{.neu} | [IV, VII]{.neu} |
 | **DKG** | Deutsche Krankenhausgesellschaft | Dachverband der Krankenhausträger | VIII |
 | **DKR** | Deutsche Kodierrichtlinien | Regeln für Diagnosen-/Prozedurenkodierung im DRG-System | VIII |
 | **DMP** | Disease-Management-Programm | strukturierte Behandlung chronisch Kranker, z. B. Diabetes | IX |
@@ -75,7 +76,7 @@ Automatisch erzeugt aus `abkuerzungen.tsv` (`python3 scripts/abkuerzungen.py`) �
 | **FDA** | Food and Drug Administration | US-Zulassungsbehörde | III, IX |
 | **FDPG** | Forschungsdatenportal für Gesundheit | zentraler Antragszugang zu MII-Daten | III, IX |
 | **FDZ** | Forschungsdatenzentrum Gesundheit | am BfArM, GKV-Abrechnungsdaten für Forschung (GDNG) | IX |
-| **FHIR** | Fast Healthcare Interoperability Resources | moderner HL7-Standard: REST, JSON, „Ressourcen“ wie Patient, Observation | I, III, IV, VII, IX, X |
+| **FHIR** | Fast Healthcare Interoperability Resources | moderner HL7-Standard: REST, JSON, „Ressourcen“ wie Patient, Observation | I, III, IV, VI, VII |
 | **FMEA** | Failure Mode and Effects Analysis | Fehlermöglichkeits- und Einflussanalyse (RPZ = Risikoprioritätszahl) | VIII |
 | **FTA** | Fault Tree Analysis | Fehlerbaumanalyse: vom Schaden rückwärts zu den Ursachen | VIII |
 | **G-BA** | Gemeinsamer Bundesausschuss | oberstes Gremium der Selbstverwaltung, Richtlinien (z. B. QS) | IV, VI, VIII, X |
@@ -86,7 +87,7 @@ Automatisch erzeugt aus `abkuerzungen.tsv` (`python3 scripts/abkuerzungen.py`) �
 | **GMDN** | Global Medical Device Nomenclature | Nomenklatur für Medizinprodukte | IV |
 | **GOÄ** | Gebührenordnung für Ärzte | Privatabrechnung | IV, VII |
 | **eHBA / HBA** | (elektronischer) Heilberufsausweis | Arztausweis für die TI, qualifizierte elektronische Signatur | I, II, IV, VII, X |
-| **HL7** | Health Level 7 | Standardfamilie für Nachrichtenaustausch (v2, v3/CDA, FHIR) | I, III, IV, V, VI, VII, IX, X |
+| **HL7** | Health Level 7 | Standardfamilie für Nachrichtenaustausch (v2, v3/CDA, FHIR) | I, III, IV, V, VI, VII |
 | **HTA** | Health Technology Assessment | systematische Bewertung medizinischer Technologien (Nutzen, Kosten, Ethik) | VI |
 | **HTML** | Hypertext Markup Language | Auszeichnungssprache für Webseiten (Curriculum Modul I) | – |
 | **HTTP / HTTPS** | Hypertext Transfer Protocol (Secure) | Webprotokoll; S = TLS-verschlüsselt | I, II, IX |
@@ -112,8 +113,8 @@ Automatisch erzeugt aus `abkuerzungen.tsv` (`python3 scripts/abkuerzungen.py`) �
 | **ITT** | Intention-to-treat | Auswertung nach zugeloster Gruppe, egal ob Therapie durchgehalten | IX |
 | **IWRS** | Interactive Web Response System | Online-Randomisierung in Studien | IX |
 | **JCI** | Joint Commission International | internationales Krankenhauszertifikat | VIII |
-| **JSON** | JavaScript Object Notation | schlankes Datenformat (Schlüssel-Wert), z. B. FHIR | I, VII, IX |
-| **KBV** | Kassenärztliche Bundesvereinigung | MIOs, IT-Sicherheitsrichtlinie für Praxen | IV, VIII, X |
+| **JSON** | JavaScript Object Notation | schlankes Datenformat (Schlüssel-Wert), z. B. FHIR | I, IV |
+| **KBV** | Kassenärztliche Bundesvereinigung | MIOs, IT-Sicherheitsrichtlinie für Praxen | IV |
 | **KHZG** | Krankenhauszukunftsgesetz | (2020) Förderprogramm für Klinik-Digitalisierung | VII |
 | **KI** | Künstliche Intelligenz | z. B. Bilderkennung in der Radiologie; EU AI Act | III, V, VI, VIII, IX |
 | **KIM** | Kommunikation im Medizinwesen | sicherer E-Mail-Dienst der TI, z. B. eArztbrief | I, II, VII, X |
@@ -135,6 +136,7 @@ Automatisch erzeugt aus `abkuerzungen.tsv` (`python3 scripts/abkuerzungen.py`) �
 | **MDS2** | Manufacturer Disclosure Statement for Medical Device Security | Herstellerformular zu den IT-Sicherheitseigenschaften eines Medizinprodukts | VIII |
 | **MDSW** | Medical Device Software | Software mit medizinischer Zweckbestimmung nach Art. 2 Nr. 1 MDR | VIII |
 | **MII** | Medizininformatik-Initiative | BMBF-Förderung, DIZ an Unikliniken, Kerndatensatz | III, IV, VII, IX |
+| [ **MIND** ]{.neu} | [Minimaler Notfalldatensatz]{.neu} | [präklinischer Kerndatensatz, Version 7.0 gemeinsam mit DIVI-Notfalleinsatzprotokoll 7.0, 262 Felder]{.neu} | [IV, VII, IX]{.neu} |
 | **MIO** | Medizinisches Informationsobjekt | KBV-Standard (FHIR) für ePA-Inhalte, z. B. Impfpass, Mutterpass | IV |
 | **ML** | Machine Learning | maschinelles Lernen: System lernt Muster aus Daten | VI |
 | **MOOC** | Massive Open Online Course | offener Online-Kurs für viele Teilnehmende | IX |
@@ -143,7 +145,7 @@ Automatisch erzeugt aus `abkuerzungen.tsv` (`python3 scripts/abkuerzungen.py`) �
 | **MPG** | Medizinproduktegesetz | bis 2021, abgelöst durch MDR + MPDG | II, VIII |
 | **MPI / EMPI** | (Enterprise) Master Patient Index | zentraler Patientenindex: ein Patient, eine ID über alle Systeme | IX |
 | **MRT** | Magnetresonanztomographie | Schnittbildgebung ohne Röntgenstrahlung | IV, V, X |
-| **NFD / NFDM** | Notfalldatensatz / Notfalldatenmanagement | Notfalldaten (eGK, künftig ePA) | I, IV, VII, X |
+| **NFD / NFDM** | Notfalldatensatz / Notfalldatenmanagement | Notfalldaten (ePA; früher eGK) | I, IV, VII, X |
 | **NLP** | Natural Language Processing | Computer verarbeitet Freitext, z. B. Arztbriefe | IV |
 | **NNT** | Number Needed to Treat | so viele behandeln, damit einer profitiert (= 1 / ARR) | III |
 | **NPV** | Negativer prädiktiver Wert | Anteil wirklich Gesunder unter den Test-Negativen | III, VI |

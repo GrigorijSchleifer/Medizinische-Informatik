@@ -838,6 +838,16 @@ FHIR ist weder mit JSON noch mit REST gleichzusetzen:
 - `Patient.id` bezeichnet die logische ID einer FHIR-Ressource.
 - `Patient.identifier` enthält fachliche Kennungen, beispielsweise eine Patientennummer.
 - Die verwendete FHIR-Version und das konkrete Profil beziehungsweise der Implementation Guide müssen zusätzlich vereinbart werden.
+
+::: {.neu}
+
+- **FHIR-Versionen in der Praxis:** Die aktuelle FHIR-Version ist R5 (5.0.0, 2023).
+  In Deutschland basieren die verbindlichen Profile (HL7-Deutschland-Basisprofile,
+  ISiK, MIOs) aber auf **FHIR R4** (4.0.1) – R5 wurde 2024 bewusst übersprungen,
+  ein Umstieg (R6) wird frühestens Ende 2027 erwartet. Im Fachgespräch daher immer
+  Version **und** Profil nennen, nicht nur „FHIR“.
+
+:::
 - HL7 v2, CDA und FHIR können abhängig vom Anwendungsfall nebeneinander eingesetzt werden.
 
 :::

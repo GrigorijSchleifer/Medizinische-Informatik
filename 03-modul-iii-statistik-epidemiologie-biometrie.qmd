@@ -415,7 +415,7 @@ Wie unterscheiden sich Prävalenz, Inzidenzproportion und Inzidenzrate?
     $\mathrm{Inzidenzproportion}=\frac{18}{180}=0{,}10=10\,\%$ in 30 Tagen.
 
 - **Inzidenzrate:** Geschwindigkeit, mit der neue Fälle in einer Population auftreten
-  - Sie wird ebenfals in einer **Kohortenstudie** oder einer **randomisierten kontrollierten Studie** mit Erfassung der individuellen Beobachtungszeit bestimmt.
+  - Sie wird ebenfalls in einer **Kohortenstudie** oder einer **randomisierten kontrollierten Studie** mit Erfassung der individuellen Beobachtungszeit bestimmt.
   	- z.B. Während 1.800 Patiententagen unter Risiko treten 18 neue Infektionen auf:  
     $\mathrm{Inzidenzrate}=\frac{18}{1.800\ \text{Patiententage}}=10$ pro 1.000 Patiententage.
 
@@ -1261,6 +1261,16 @@ Merksatz: Die MII schafft den gemeinsamen Rahmen, die DIZ integrieren und schüt
 
 - Die Datenbestände der MII werden grundsätzlich **dezentral an den Standorten** gehalten. Das FDPG ist daher kein zentraler Speicher sämtlicher Patientendaten.
 - Der **MII-Kerndatensatz** legt gemeinsame Datenstrukturen und semantische Festlegungen fest. Er wird technisch mit **Health Level Seven Fast Healthcare Interoperability Resources (HL7 FHIR)** repräsentiert und verwendet geeignete Terminologien, beispielsweise **Logical Observation Identifiers Names and Codes (LOINC)** für Laborbefunde.
+
+::: {.neu}
+
+- **Sekundärnutzung beginnt vor der Klinik:** Auch präklinische Kerndatensätze
+  fliessen in Register und Forschung ein – z. B. der harmonisierte Kerndatensatz
+  „Präklinische Notfalldokumentation“ (DIVI-Notfalleinsatzprotokoll / MIND 7.0,
+  262 Felder), der mit dem DIVI-Kerndatensatz „Notaufnahme“ interoperabel ist
+  und künftig in FHIR überführt werden soll (ausführlich: Modul VII).
+
+:::
 - Das **FDPG der MII** darf nicht mit dem **Forschungsdatenzentrum Gesundheit (FDZ Gesundheit)** beim Bundesinstitut für Arzneimittel und Medizinprodukte verwechselt werden. Das FDZ Gesundheit ist eine andere Infrastruktur, insbesondere für Abrechnungsdaten gesetzlich Versicherter und für Forschungszwecke bereitgestellte Daten der elektronischen Patientenakte.
 
 :::

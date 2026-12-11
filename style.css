@@ -92,3 +92,14 @@ strong {
   text-decoration: underline dotted;
   text-underline-offset: 2px;
 }
+
+/* Neue Ergänzungen (PR): blau markiert – Klasse .neu, siehe neu.lua für PDF */
+.neu {
+  color: #0b5ed7;
+}
+
+.exam-question.neu {
+  color: #0b5ed7;
+  border-left-color: #0b5ed7;
+  background-color: #e7f0fe;
+}

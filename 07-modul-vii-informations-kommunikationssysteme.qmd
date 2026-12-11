@@ -713,6 +713,73 @@ Quellen geprüft am 16.11.2026.
 
 
 
+::: {.exam-question .neu}
+Was ist der Kerndatensatz „Präklinische Notfalldokumentation“ (DIVI-Notfalleinsatzprotokoll 7.0 / MIND 7.0), und wie lässt er sich in FHIR abbilden?
+:::
+
+:::: {.exam-answer}
+
+::: {.neu}
+
+- **Ein einheitlicher Kerndatensatz für die präklinische Notfalldokumentation in Deutschland:** Das DIVI-Notfalleinsatzprotokoll 7.0 und der Minimale Notfalldatensatz (MIND) 7.0 beschreiben denselben Kerndatensatz – das Protokoll ist die dokumentierte Form, MIND die maschinenlesbare Felddefinition.
+  - **262 definierte Datenfelder**, harmonisiert aus MIND 4.0 und DIVI-Notfalleinsatzprotokoll 6.1 durch eine nationale Expertengruppe unter Leitung der DIVI-Sektion Notfalldokumentation (seit März 2024).
+  - Für jedes Feld sind Erläuterung, Pflichtfeldbedingung, Plausibilitätsprüfung und technische Vorgabe festgelegt.
+  - Technisch liegt der Datensatz als einheitliches XML-Datenschema (XSD) vor und ist in ART-DECOR modelliert.
+- **Zweck:** strukturierte Informationserfassung, standardisierte Fallübergabe Rettungsdienst → Notaufnahme, Leistungsdokumentation, Qualitätssicherung und Sekundärdatennutzung (Register, Forschung).
+- **Interoperabilität:** Der Kerndatensatz wurde so konzipiert, dass er mit dem bereits bestehenden DIVI-Kerndatensatz „Notaufnahme“ interoperabel ist.
+- **FHIR-Überführung geplant, aber noch kein veröffentlichtes FHIR-Profil (Stand: 12/2026):** Die Überführung in HL7 FHIR soll künftig die standardisierte digitale Übertragung an Leitstellen, Notaufnahmen, vertragsärztliche Notdienstpraxen und Register ermöglichen. Eine Mapping-Tabelle wie die untenstehende ist daher ein **Entwurf nach FHIR R5**, kein amtliches Mapping.
+
+:::
+
+**Beispiel-Mapping (Entwurf, FHIR R5; deutsche Profile bauen auf FHIR R4 auf):**
+
+| MIND-7.0-Inhalt (Beispiel) | FHIR-Ressource | Abbildung (Beispiel) |
+|---|---|---|
+| Einsatz: Datum, Uhrzeit, Einsatznummer | `Encounter` | `Encounter.class` = `EMER`, `Encounter.period`, `Encounter.identifier` (Einsatznummer) |
+| Patient: Name, Geburtsdatum, Geschlecht | `Patient` | `Patient.name`, `Patient.birthDate`, `Patient.gender`; Kennung (z. B. KVNR) als `Patient.identifier` mit System `http://fhir.de/sid/gkv/kvnr` |
+| Vitalparameter: Herzfrequenz, Blutdruck, SpO~2~, Atemfrequenz, Temperatur | `Observation` | je ein `Observation`-Eintrag mit LOINC-Code, z. B. Herzfrequenz `8867-4`, Blutdruck-Panel `85354-9`, SpO~2~ `59408-5`, Atemfrequenz `9279-2`, Temperatur `8310-5`; Messwert in `Observation.valueQuantity` mit UCUM-Einheit |
+| Bewusstseinslage: Glasgow Coma Scale (GCS) | `Observation` | LOINC `9269-2` (GCS gesamt), Einzelwerte als `Observation.component` |
+| Verdachts-/Arbeitsdiagnose | `Condition` | `Condition.code` mit ICD-10-GM (`http://fhir.de/CodeSystem/bfarm/icd-10-gm`) oder SNOMED CT (`http://snomed.info/sct`) |
+| Massnahmen (z. B. Atemwegssicherung, i.v.-Zugang, Defibrillation) | `Procedure` | `Procedure.code` (SNOMED CT), `Procedure.performedDateTime`, `Procedure.performer` |
+| Medikamente (Wirkstoff, Dosis, Zeitpunkt, Applikationsweg) | `MedicationAdministration` | `MedicationAdministration.medicationCodeableConcept`, `dosage.dose`, `effectiveDateTime` |
+| Übergabe an die Notaufnahme | `Composition` + `Bundle` | Übergabedokument als `Composition` (Titel, Abschnitte, Verweise auf `Encounter`, `Patient`, `Observation`), transportiert als `Bundle` vom Typ `document` |
+
+::: {.neu}
+
+- **Warum kein 1:1-Mapping:** MIND-Felder sind teils Pflichtfelder mit Plausibilitätsregeln; in FHIR müssen diese Regeln erst in Profilen (z. B. Kardinalitäten, `mustSupport`, ValueSets) festgeschrieben werden. Ein Feld ohne Entsprechung im Basisprofil braucht eine Extension oder ein nationales Profil.
+- **Merksatz-Vorbereitung:** Wer die Tabelle kann, kann im Fachgespräch erklären, warum Interoperabilität mehr ist als „wir schicken FHIR“: Ohne abgestimmte Profile, Terminologien und Pflichtfeldregeln bleibt derselbe Standard unverständlich.
+
+:::
+
+Merksatz: MIND 7.0 und DIVI-Notfalleinsatzprotokoll 7.0 sind ein gemeinsamer Kerndatensatz mit 262 Feldern; FHIR bildet ihn mit `Encounter`, `Patient`, `Observation`, `Condition`, `Procedure` und `MedicationAdministration` ab – aber erst ein abgestimmtes Profil macht daraus echte Interoperabilität.
+
+::: {.callout-note title="Gut zu wissen" appearance="simple"}
+
+::: {.neu}
+
+- **Personen und Quelle:** Sprecherin der DIVI-Sektion Notfalldokumentation ist Prof. Dr. Sabine Blaschke (Ärztliche Leitung Zentrale Notaufnahme, Universitätsmedizin Göttingen); sie ist Letztautorin der wissenschaftlichen Publikation zum Datensatz. Die Datensätze stehen kostenfrei über die DIVI-Sektion Notfalldokumentation zur Verfügung, das Protokoll 7.0 zusätzlich als PDF.
+- **Abgrenzung:** Der MIND ist ein **Einsatz**datensatz (präklinisch, Rettungsdienst). Er ist nicht der Notfalldatensatz der ePA (patientengeführt, freiwillig) – dazu Modul IV.
+
+:::
+
+:::
+
+::: {.callout-note title="Literatur" appearance="simple"}
+
+::: {.neu}
+
+- Reng M et al.: *Einheitliche Präklinische Notfalldokumentation in Deutschland und Herstellung der Interoperabilität zum Datensatz Notaufnahme – DIVI Notfalleinsatzprotokoll und MIND Version 7.0*. Notfall + Rettungsmedizin, 2026. DOI: [10.1007/s10049-026-01792-9](https://doi.org/10.1007/s10049-026-01792-9)
+- DIVI: *Neuer Standard für die präklinische Notfalldokumentation*, 12.11.2026.  <https://www.divi.de/aktuelle-meldungen/praeklinische-notfalldokumentation>
+- HL7 International: *FHIR Release 5*, Abschnitte „Encounter“, „Observation“, „Condition“, „Procedure“, „MedicationAdministration“, „Composition“, „Bundle“.  <https://hl7.org/fhir/R5/>
+- HL7 Deutschland: *Basisprofile*.  <https://hl7.de/themen/basisprofile/>
+
+Quellen geprüft am 11.12.2026. Stand: 12/2026.
+
+:::
+
+:::
+::::
+
 ## IT-Servicemanagement
 
 ::: {.exam-question}
@@ -872,11 +939,31 @@ Wie wird ein KIS an die Telematikinfrastruktur angebunden, und welche Rolle spie
 - **ISiK:** standardisiert FHIR-basierte Programmierschnittstellen zwischen KIS und Krankenhausanwendungen.
   - ISiK verbessert die Interoperabilität innerhalb des Krankenhauses, stellt aber nicht selbst den Zugang zur TI her.
 
+::: {.neu}
+
+  - **ISiK Stufe 5:** veröffentlicht am 01.07.2025, **verbindlich ab 31.05.2027**
+    (Anlage 1 der Gesundheits-IT-Interoperabilitäts-Governance-Verordnung, GIGV).
+    Die Stufe umfasst u. a. die Module Basis, Dokumentenaustausch, Vitalparameter
+    und Körpermasse, Terminplanung, Medikation, Labor und Überleitung
+    Intensiv- ↔ Normalstation.
+  - **FHIR-Version in Deutschland: R4.** Alle verbindlichen deutschen Profile
+    (HL7-Deutschland-Basisprofile, ISiK, MIOs) basieren auf FHIR R4 (4.0.1).
+    Die aktuelle FHIR-Version R5 (5.0.0, 2023) wird in Deutschland vorerst nicht
+    flächendeckend eingeführt; ein Umstieg (R6) wird frühestens Ende 2027 erwartet.
+
+
 Merksatz: Konnektor, Highspeed-Konnektor oder TI-Gateway schaffen den TI-Zugang; elektronische Identitäten weisen Einrichtung und Personen aus; ePA, E-Rezept und KIM sind TI-Anwendungen, ISiK standardisiert KIS-Schnittstellen.
 
 ::: {.callout-note title="Gut zu wissen" appearance="simple"}
 
 TI-Zugang und ISiK erfüllen unterschiedliche Aufgaben: Der TI-Zugang verbindet das Krankenhaus mit TI-Fachdiensten; ISiK ermöglicht standardisierte FHIR-Schnittstellen zwischen Krankenhausanwendungen.
+
+::: {.neu}
+
+- **Merken für die Prüfung:** ISiK ist eine KIS-Schnittstelle (FHIR, R4), kein
+  TI-Zugang. Wer „ISiK“ sagt, muss Stufe 5 und den 31.05.2027 nennen können.
+
+:::
 
 :::
 
@@ -888,6 +975,13 @@ TI-Zugang und ISiK erfüllen unterschiedliche Aufgaben: Der TI-Zugang verbindet 
   <https://www.gematik.de/krankenhaeuser>
 - gematik: *ISiK – Informationstechnische Systeme in Krankenhäusern*.  
   <https://fachportal.gematik.de/zielgruppen/primaersystemhersteller/isik>
+::: {.neu}
+
+- HL7 Deutschland: *Basisprofile*.  <https://hl7.de/themen/basisprofile/>
+
+Stand: 12/2026.
+
+:::
 - gematik: *KIM – Kommunikation im Medizinwesen*.  
   <https://www.gematik.de/anwendungen/kim>
 - Bundesärztekammer: *(Muster-)Kursbuch Medizinische Informatik*. 2. Auflage, 2022, Abschnitt 4.7, S. 16.

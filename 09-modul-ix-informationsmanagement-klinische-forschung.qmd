@@ -98,6 +98,20 @@ Wie werden Gesundheitsdaten für die vernetzte Forschung gemeinsam genutzt, und 
 - **Medizininformatik-Initiative (MII):** Datenintegrationszentren (DIZ) bereiten klinische Routinedaten nach einem gemeinsamen Kerndatensatz auf. Das Forschungsdatenportal für Gesundheit (FDPG) unterstützt Machbarkeitsabfragen und Anträge auf Datennutzung.
 - **Europäischer Gesundheitsdatenraum (European Health Data Space, EHDS):** Der europäische Rechtsrahmen regelt die Primärnutzung von Gesundheitsdaten für die Versorgung und die Sekundärnutzung unter anderem für Forschung. Die Vorgaben werden schrittweise angewendet.
 
+::: {.neu}
+
+  - **EHDS im Detail (Stand: 12/2026):** Verordnung (EU) 2025/327, in Kraft seit
+    26.03.2025, allgemeine Geltung ab 26.03.2027. Pflichten für EHR-Systeme kommen
+    in zwei Wellen: ab 26.03.2029 für Patientenkurzakten, E-Rezepte und
+    E-Dispensierung; ab 26.03.2031 für medizinische Bilder, Laborbefunde und
+    Entlassberichte. Das europäische Austauschformat (EEHRxF) baut auf **FHIR R4** auf.
+  - **Sekundärnutzung aus der Präklinik:** Harmonisierte Kerndatensätze wie MIND 7.0
+    (DIVI-Notfalleinsatzprotokoll 7.0, 262 Felder) sind dafür gemacht, aus der
+    Rettungskette in Register und Forschung zu fliessen – ein Beispiel dafür, dass
+    Interoperabilität nicht erst im Krankenhaus beginnt (ausführlich: Modul VII).
+
+:::
+
 | FAIR-Prinzip | Was bedeutet es praktisch? |
 |---|---|
 | **Findable – auffindbar** | Ein dauerhafter Identifikator und durchsuchbare Metadaten machen den Datensatz auffindbar. |

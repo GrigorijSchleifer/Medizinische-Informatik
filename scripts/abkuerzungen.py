@@ -26,13 +26,18 @@ def main():
     rows.sort(key=lambda r: r[0].lower().lstrip("e") if r[0][:1] == "e" and r[0][1:2].isupper() else r[0].lower())
 
     known, lines, missing = set(), [], []
-    for abbr, full, meaning in rows:
+    for row in rows:
+        abbr, full, meaning = row[:3]
+        is_new = len(row) > 3 and row[3].strip().lower() == "neu"
         variants = [v.strip() for v in abbr.split("/")]
         known.update(variants)
         hits = [ROMAN[i] for i, t in enumerate(texts) if any(pattern(v).search(t) for v in variants)]
         if not hits:
             missing.append(abbr)
-        lines.append(f"| **{abbr}** | {full} | {meaning} | {', '.join(hits) or '–'} |")
+        if is_new:
+            lines.append(f"| [ **{abbr}** ]{{.neu}} | [ {full} ]{{.neu}} | [ {meaning} ]{{.neu}} | [ {', '.join(hits) or '–'} ]{{.neu}} |")
+        else:
+            lines.append(f"| **{abbr}** | {full} | {meaning} | {', '.join(hits) or '–'} |")
 
     out = [
         "# Abkürzungsverzeichnis {#abkuerzungen}",

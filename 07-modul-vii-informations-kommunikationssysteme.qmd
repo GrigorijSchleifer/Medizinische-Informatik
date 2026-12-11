@@ -735,13 +735,13 @@ Was ist der Kerndatensatz „Präklinische Notfalldokumentation“ (DIVI-Notfall
 
 | MIND-7.0-Inhalt (Beispiel) | FHIR-Ressource | Abbildung (Beispiel) |
 |---|---|---|
-| Einsatz: Datum, Uhrzeit, Einsatznummer | `Encounter` | `Encounter.class` = `EMER`, `Encounter.period`, `Encounter.identifier` (Einsatznummer) |
+| Einsatz: Datum, Uhrzeit, Einsatznummer | `Encounter` | `Encounter.class` (Liste von `CodeableConcept`, z. B. mit Code `EMER`), `Encounter.actualPeriod`, `Encounter.identifier` (Einsatznummer) |
 | Patient: Name, Geburtsdatum, Geschlecht | `Patient` | `Patient.name`, `Patient.birthDate`, `Patient.gender`; Kennung (z. B. KVNR) als `Patient.identifier` mit System `http://fhir.de/sid/gkv/kvnr` |
-| Vitalparameter: Herzfrequenz, Blutdruck, SpO~2~, Atemfrequenz, Temperatur | `Observation` | je ein `Observation`-Eintrag mit LOINC-Code, z. B. Herzfrequenz `8867-4`, Blutdruck-Panel `85354-9`, SpO~2~ `59408-5`, Atemfrequenz `9279-2`, Temperatur `8310-5`; Messwert in `Observation.valueQuantity` mit UCUM-Einheit |
+| Vitalparameter: Herzfrequenz, Blutdruck, SpO~2~, Atemfrequenz, Temperatur | `Observation` | je ein `Observation`-Eintrag mit LOINC-Code, z. B. Herzfrequenz `8867-4`, Blutdruck-Panel `85354-9`, SpO~2~ `59408-5`, Atemfrequenz `9279-2`, Temperatur `8310-5`; Einzelmesswerte in `Observation.valueQuantity` mit UCUM-Einheit. Beim Blutdruck-Panel stehen Systole (`8480-6`) und Diastole (`8462-4`) getrennt in `Observation.component.valueQuantity`. |
 | Bewusstseinslage: Glasgow Coma Scale (GCS) | `Observation` | LOINC `9269-2` (GCS gesamt), Einzelwerte als `Observation.component` |
 | Verdachts-/Arbeitsdiagnose | `Condition` | `Condition.code` mit ICD-10-GM (`http://fhir.de/CodeSystem/bfarm/icd-10-gm`) oder SNOMED CT (`http://snomed.info/sct`) |
-| Massnahmen (z. B. Atemwegssicherung, i.v.-Zugang, Defibrillation) | `Procedure` | `Procedure.code` (SNOMED CT), `Procedure.performedDateTime`, `Procedure.performer` |
-| Medikamente (Wirkstoff, Dosis, Zeitpunkt, Applikationsweg) | `MedicationAdministration` | `MedicationAdministration.medicationCodeableConcept`, `dosage.dose`, `effectiveDateTime` |
+| Massnahmen (z. B. Atemwegssicherung, i.v.-Zugang, Defibrillation) | `Procedure` | `Procedure.code` (SNOMED CT), `Procedure.occurrenceDateTime`, `Procedure.performer` |
+| Medikamente (Wirkstoff, Dosis, Zeitpunkt, Applikationsweg) | `MedicationAdministration` | `MedicationAdministration.medication` (`CodeableReference`), `dosage.dose`, `occurenceDateTime` |
 | Übergabe an die Notaufnahme | `Composition` + `Bundle` | Übergabedokument als `Composition` (Titel, Abschnitte, Verweise auf `Encounter`, `Patient`, `Observation`), transportiert als `Bundle` vom Typ `document` |
 
 ::: {.neu}
@@ -758,7 +758,7 @@ Merksatz: MIND 7.0 und DIVI-Notfalleinsatzprotokoll 7.0 sind ein gemeinsamer Ker
 ::: {.neu}
 
 - **Personen und Quelle:** Sprecherin der DIVI-Sektion Notfalldokumentation ist Prof. Dr. Sabine Blaschke (Ärztliche Leitung Zentrale Notaufnahme, Universitätsmedizin Göttingen); sie ist Letztautorin der wissenschaftlichen Publikation zum Datensatz. Die Datensätze stehen kostenfrei über die DIVI-Sektion Notfalldokumentation zur Verfügung, das Protokoll 7.0 zusätzlich als PDF.
-- **Abgrenzung:** Der MIND ist ein **Einsatz**datensatz (präklinisch, Rettungsdienst). Er ist nicht der Notfalldatensatz der ePA (patientengeführt, freiwillig) – dazu Modul IV.
+- **Abgrenzung:** Der MIND ist ein **Einsatz**datensatz (präklinisch, Rettungsdienst). Der patientengeführte NFD/NFDM wird regulär auf der eGK geführt; eine zusätzliche ePA-Kopie ist möglich. Die Überführung in die elektronische Patientenkurzakte ist für 2028 geplant – dazu Modul IV.
 
 :::
 
@@ -951,6 +951,7 @@ Wie wird ein KIS an die Telematikinfrastruktur angebunden, und welche Rolle spie
     Die aktuelle FHIR-Version R5 (5.0.0, 2023) wird in Deutschland vorerst nicht
     flächendeckend eingeführt; ein Umstieg (R6) wird frühestens Ende 2027 erwartet.
 
+:::
 
 Merksatz: Konnektor, Highspeed-Konnektor oder TI-Gateway schaffen den TI-Zugang; elektronische Identitäten weisen Einrichtung und Personen aus; ePA, E-Rezept und KIM sind TI-Anwendungen, ISiK standardisiert KIS-Schnittstellen.
 

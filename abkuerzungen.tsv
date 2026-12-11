@@ -1,4 +1,4 @@
-Abkürzung	ausgeschrieben	Bedeutung / Klinik-Beispiel
+Abkürzung	ausgeschrieben	Bedeutung / Klinik-Beispiel	neu
 AAL	Ambient Assisted Living	altersgerechte Assistenzsysteme in der Wohnung, z. B. Sturzsensor
 ABDA	Bundesvereinigung Deutscher Apothekerverbände	Dachverband der Apotheker; ABDATA liefert die Arzneimitteldatenbank fürs KIS
 ADT	Admission, Discharge, Transfer	HL7-v2-Nachrichtentyp für Aufnahme, Entlassung, Verlegung
@@ -40,6 +40,7 @@ CT	Computertomographie	auch: „Clinical Terms“ in SNOMED CT
 CTMS	Clinical Trial Management System	Studienverwaltung: Zentren, Patienten, Monitoring
 DEMIS	Deutsches Elektronisches Melde- und Informationssystem für den Infektionsschutz	IfSG-Meldungen elektronisch ans Gesundheitsamt
 DICOM	Digital Imaging and Communications in Medicine	Standard für Bilddaten und deren Übertragung (CT, MRT, Röntgen)
+DIVI	Deutsche Interdisziplinäre Vereinigung für Intensiv- und Notfallmedizin	Fachgesellschaft; Herausgeberin des präklinischen Notfalleinsatzprotokolls	neu
 DiGA	Digitale Gesundheitsanwendung	„App auf Rezept“, BfArM-Verzeichnis
 DiPA	Digitale Pflegeanwendung	Pflege-Pendant zur DiGA (SGB XI)
 DIMDI	Deutsches Institut für Medizinische Dokumentation und Information	2020 im BfArM aufgegangen
@@ -122,6 +123,7 @@ MD	Medizinischer Dienst	(früher MDK) prüft u. a. Krankenhausabrechnungen
 MDC	Major Diagnostic Category	Hauptdiagnosegruppe im DRG-System
 MDR	Medical Device Regulation	EU-Medizinprodukteverordnung 2017/745, löst MPG ab
 MII	Medizininformatik-Initiative	BMBF-Förderung, DIZ an Unikliniken, Kerndatensatz
+MIND	Minimaler Notfalldatensatz	präklinischer Kerndatensatz, Version 7.0 gemeinsam mit DIVI-Notfalleinsatzprotokoll 7.0, 262 Felder	neu
 MIO	Medizinisches Informationsobjekt	KBV-Standard (FHIR) für ePA-Inhalte, z. B. Impfpass, Mutterpass
 ML	Machine Learning	maschinelles Lernen: System lernt Muster aus Daten
 MOOC	Massive Open Online Course	offener Online-Kurs für viele Teilnehmende
@@ -129,7 +131,7 @@ MPDG	Medizinprodukterecht-Durchführungsgesetz	deutsche Ergänzung zur MDR
 MPG	Medizinproduktegesetz	bis 2021, abgelöst durch MDR + MPDG
 MPI / EMPI	(Enterprise) Master Patient Index	zentraler Patientenindex: ein Patient, eine ID über alle Systeme
 MRT	Magnetresonanztomographie	Schnittbildgebung ohne Röntgenstrahlung
-NFD / NFDM	Notfalldatensatz / Notfalldatenmanagement	Notfalldaten (eGK, künftig ePA)
+NFD / NFDM	Notfalldatensatz / Notfalldatenmanagement	regulär auf der eGK; zusätzliche ePA-Kopie möglich; Überführung in die elektronische Patientenkurzakte für 2028 geplant
 NLP	Natural Language Processing	Computer verarbeitet Freitext, z. B. Arztbriefe
 NNT	Number Needed to Treat	so viele behandeln, damit einer profitiert (= 1 / ARR)
 NPV	Negativer prädiktiver Wert	Anteil wirklich Gesunder unter den Test-Negativen

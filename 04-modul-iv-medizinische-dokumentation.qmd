@@ -422,17 +422,17 @@ Quellen geprüft am 12.11.2026.
 
 
 ::: {.exam-question .neu}
-Wie unterscheidet sich der Notfalldatensatz in der ePA vom präklinischen Notfalldatensatz (MIND/DIVI 7.0), und was sind MIOs?
+Wie unterscheidet sich das Notfalldatenmanagement (NFD/NFDM; regulär auf der eGK, zusätzliche ePA-Kopie möglich) vom präklinischen Notfalldatensatz (MIND/DIVI 7.0), und was sind MIOs?
 :::
 
 :::: {.exam-answer}
 
 ::: {.neu}
 
-- **Notfalldatensatz in der ePA (NFD):** patientengeführte, freiwillige Auswahl für den Notfall – z. B. relevante Erkrankungen, Dauermedikation, Allergien, Implantate, Schwangerschaft, Kontaktpersonen.
+- **Notfalldatenmanagement (NFD/NFDM):** patientengeführte, freiwillige Auswahl für den Notfall – z. B. relevante Erkrankungen, Dauermedikation, Allergien, Implantate, Schwangerschaft, Kontaktpersonen. Der Datensatz wird regulär auf der eGK geführt; eine zusätzliche Kopie in der ePA ist möglich.
   - Zweck: Versorgung unterstützen, wenn eine vollständige Anamnese nicht rechtzeitig oder nicht zuverlässig möglich ist (z. B. bewusstlose Person).
   - Er ersetzt weder Anamnese noch Behandlungsakte noch Medikationsplan.
-  - Er liegt in der ePA; die frühere Ablage auf der eGK ist Altbestand.
+  - Die Überführung in die elektronische Patientenkurzakte ist für 2028 geplant.
 - **Präklinischer Notfalldatensatz (MIND 7.0 / DIVI-Notfalleinsatzprotokoll 7.0):** einsatzbezogener, strukturierter Kerndatensatz des Rettungsdienstes mit 262 definierten Datenfeldern (ausführlich: Modul VII).
   - Zweck: Einsatzdokumentation, standardisierte Übergabe an die Notaufnahme, Qualitätssicherung, Register und Forschung.
   - Unterschied zum NFD: Der MIND dokumentiert **einen Einsatz** (Zeiten, Vitalparameter, Massnahmen, Medikamente), der NFD beschreibt **eine Person** (Vorerkrankungen, Allergien, Dauermedikation).
@@ -441,13 +441,13 @@ Wie unterscheidet sich der Notfalldatensatz in der ePA vom präklinischen Notfal
 
 :::
 
-Merksatz: Der ePA-Notfalldatensatz beschreibt die Person, MIND/DIVI 7.0 dokumentiert den Einsatz, und ein MIO legt fest, wie ein ePA-Inhalt technisch als FHIR abzubilden ist.
+Merksatz: Der NFD/NFDM beschreibt die Person und wird regulär auf der eGK geführt (eine zusätzliche ePA-Kopie ist möglich; die Überführung in die Patientenkurzakte ist für 2028 geplant); MIND/DIVI 7.0 dokumentiert den Einsatz, und ein MIO legt fest, wie ein ePA-Inhalt technisch als FHIR abzubilden ist.
 
 ::: {.callout-note title="Gut zu wissen" appearance="simple"}
 
 ::: {.neu}
 
-- **Prüfungsfalle:** „Notfalldatensatz“ ohne Zusatz ist mehrdeutig. Im Fachgespräch immer klären: ePA-Notfalldatensatz (NFD, patientengeführt) oder präklinischer Kerndatensatz (MIND/DIVI 7.0, einsatzbezogen)?
+- **Prüfungsfalle:** „Notfalldatensatz“ ohne Zusatz ist mehrdeutig. Im Fachgespräch immer klären: NFD/NFDM (patientengeführt, regulär auf der eGK; zusätzliche ePA-Kopie möglich) oder präklinischer Kerndatensatz (MIND/DIVI 7.0, einsatzbezogen)?
 - **Querverweis:** Das FHIR-Mapping des MIND steht in Modul VII („Interoperabilität und Schnittstellen“).
 
 :::

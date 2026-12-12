@@ -741,7 +741,7 @@ Was ist der Kerndatensatz „Präklinische Notfalldokumentation“ (DIVI-Notfall
 | Bewusstseinslage: Glasgow Coma Scale (GCS) | `Observation` | LOINC `9269-2` (GCS gesamt), Einzelwerte als `Observation.component` |
 | Verdachts-/Arbeitsdiagnose | `Condition` | `Condition.code` mit ICD-10-GM (`http://fhir.de/CodeSystem/bfarm/icd-10-gm`) oder SNOMED CT (`http://snomed.info/sct`) |
 | Massnahmen (z. B. Atemwegssicherung, i.v.-Zugang, Defibrillation) | `Procedure` | `Procedure.code` (SNOMED CT), `Procedure.occurrenceDateTime`, `Procedure.performer` |
-| Medikamente (Wirkstoff, Dosis, Zeitpunkt, Applikationsweg) | `MedicationAdministration` | `MedicationAdministration.medication` (`CodeableReference`), `dosage.dose`, `occurenceDateTime` |
+| Medikamente (Wirkstoff, Dosis, Zeitpunkt, Applikationsweg) | `MedicationAdministration` | `MedicationAdministration.medication` (`CodeableReference`), `dosage.dose`, `occurrenceDateTime` |
 | Übergabe an die Notaufnahme | `Composition` + `Bundle` | Übergabedokument als `Composition` (Titel, Abschnitte, Verweise auf `Encounter`, `Patient`, `Observation`), transportiert als `Bundle` vom Typ `document` |
 
 ::: {.neu}

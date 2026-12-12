@@ -31,6 +31,7 @@ from: markdown+lists_without_preceding_blankline
 filters:
   - merksatz.lua
   - abkuerzungen-tooltip.lua
+  - neu.lua
 
 format:
   html:

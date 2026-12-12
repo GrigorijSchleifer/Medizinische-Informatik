@@ -578,6 +578,24 @@ In **Fast Healthcare Interoperability Resources (FHIR)** können unterschiedlich
 
 Diese Ressourcen ermöglichen einen standardisierten Datenaustausch, bilden aber allein noch keine vollständige Workflow-Engine und gewährleisten weder die lokale Umsetzung noch die medizinische Richtigkeit des Pfades.
 
+::: {.neu}
+
+- **Beispiel aus der Notfallmedizin – Connect_ED:** Verbundprojekt der
+  Universitätsmedizin Göttingen (Leitung: Prof. Dr. Sabine Blaschke, Ärztliche
+  Leitung Zentrale Notaufnahme; Institut für Medizinische Informatik:
+  Prof. Dr. Dagmar Krefting) mit Charité Berlin und DFKI, gefördert vom BMBF
+  mit 2,7 Mio. Euro, Laufzeit 01.08.2022–31.07.2025. Ziel war ein
+  KI-gestützter Kollaborationsdienst zwischen Rettungsdienst und Zentraler
+  Notaufnahme: Echtzeit-Übergabe aller relevanten Behandlungsdaten und Befunde,
+  interaktive Assistenz für administrative, organisatorische und
+  notfallmedizinische Prozesse auf mobilen Endgeräten und Wearables, evaluiert
+  in einer Pilotstudie in Göttingen und Berlin. Der Abschlussbericht liegt seit
+  November 2025 vor. Connect_ED zeigt exemplarisch, was `PlanDefinition`,
+  `CarePlan` und `Task` in der Versorgung bedeuten – und dass ein Pfad erst
+  durch die lokale Umsetzung und die Datenübergabe wirksam wird.
+
+:::
+
 :::
 
 ::: {.callout-note title="Literatur" appearance="simple"}
@@ -594,6 +612,14 @@ Diese Ressourcen ermöglichen einen standardisierten Datenaustausch, bilden aber
   <https://hl7.org/fhir/R5/plandefinition.html>  
   <https://hl7.org/fhir/R5/careplan.html>  
   <https://hl7.org/fhir/R5/task.html>
+::: {.neu}
+
+- Universitätsmedizin Göttingen: *Im Notfall: Mehr Tempo durch digitale Unterstützung und Künstliche Intelligenz* (Connect_ED, 09.11.2022).  <https://idw-online.de/de/pdfnews804413>
+- TIB Open Access: *Vorhaben CONNECT_ED – Abschlussbericht*, 17.11.2025.  <https://oa.tib.eu/renate/server/api/core/bitstreams/a129ce22-1a2d-42e0-a410-2dab5f36cee3/content>
+
+Stand: 12/2026.
+
+:::
 
 Quellen geprüft am 15.11.2026.
 

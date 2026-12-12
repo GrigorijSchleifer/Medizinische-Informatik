@@ -136,6 +136,16 @@ Was ist die Telematikinfrastruktur, welche Rolle spielt die elektronische Gesund
 | **TI-Messenger (TIM)** | Ermöglicht sichere Kommunikation per Chat. |
 | **Elektronische Patientenakte (ePA)** | Macht bereitgestellte Behandlungsinformationen für Versicherte und berechtigte Behandelnde zugänglich. |
 
+::: {.neu}
+
+- **ePA-Daten (Stand: 12/2026):** Die Opt-out-ePA für alle wird seit 29.04.2025
+  bundesweit ausgerollt; seit 01.10.2025 müssen Leistungserbringer sie befüllen.
+  Das Notfalldatenmanagement wird regulär auf der eGK geführt; eine zusätzliche
+  ePA-Kopie ist möglich. Die Überführung in die elektronische Patientenkurzakte
+  ist für 2028 geplant (ausführlich: Modul IV).
+
+:::
+
 Merksatz: Die TI verbindet Einrichtungen und Dienste. Die eGK steht für die versicherte Person, der eHBA für den Heilberufsangehörigen und die SMC-B für die Einrichtung.
 
 ::::

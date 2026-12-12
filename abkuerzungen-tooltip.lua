@@ -12,7 +12,7 @@ for line in io.lines(pandoc.path.join({ dir, "abkuerzungen.tsv" })) do
   if header then
     header = false
   else
-    local key, long, meaning = line:gsub("\r$", ""):match("^([^\t]*)\t([^\t]*)\t?(.*)$")
+    local key, long, meaning = line:gsub("\r$", ""):match("^([^\t]*)\t([^\t]*)\t([^\t]*)")
     if key and key ~= "" then
       local tip = meaning ~= "" and (long .. " — " .. meaning) or long
       -- "AU / eAU" = zwei Kürzel; "SNOMED CT" -> erstes Wort (Pandoc trennt an Leerzeichen)

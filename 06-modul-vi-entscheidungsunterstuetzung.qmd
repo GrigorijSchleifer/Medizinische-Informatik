@@ -612,6 +612,7 @@ Diese Ressourcen ermöglichen einen standardisierten Datenaustausch, bilden aber
   <https://hl7.org/fhir/R5/plandefinition.html>  
   <https://hl7.org/fhir/R5/careplan.html>  
   <https://hl7.org/fhir/R5/task.html>
+
 ::: {.neu}
 
 - Universitätsmedizin Göttingen: *Im Notfall: Mehr Tempo durch digitale Unterstützung und Künstliche Intelligenz* (Connect_ED, 09.11.2022).  <https://idw-online.de/de/pdfnews804413>
